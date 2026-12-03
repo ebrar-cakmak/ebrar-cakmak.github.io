@@ -51,7 +51,7 @@ window.SITE = {
         "I fabricate our infrared photodetectors in the cleanroom, including maskless direct-write lithography.",
         "The III–V heterostructures come from our group's in-house molecular beam epitaxy (MBE) system, so I get to see a device from its epitaxial layers all the way to the measurement bench."
       ],
-      skills: ["Device fabrication", "Maskless direct-write lithography"],
+      skills: [],
       photo: { src: "photos/mbe.jpg", caption: "Our group's MBE system" }
     },
     interests: [
@@ -135,6 +135,7 @@ window.SITE = {
   ],
   toolbox: [
     { group: "Fabrication", items: ["Device fabrication", "Lithography", "Maskless direct-write lithography"] },
+    { group: "Epitaxial growth", items: ["Experience with MBE growth of III–V semiconductor heterostructures"] },
     { group: "Characterization", items: ["Spectral responsivity", "Dark current", "Noise and frequency response", "Background-limited performance", "Infrared imaging"] },
     { group: "Design & simulation", items: ["MATLAB", "Cadence", "COMSOL Multiphysics"] },
     { group: "Languages", items: ["Turkish (native)", "English (fluent)"] }
