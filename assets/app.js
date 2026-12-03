@@ -288,7 +288,7 @@
   }
 
   /* ---------- Path ---------- */
-  const FILTERS = [['all', 'All'], ['Research', 'Research'], ['Education', 'Education'], ['Teaching', 'Teaching'], ['Milestones', 'Milestones']];
+  const FILTERS = [['all', 'All'], ['Research', 'Research'], ['Education', 'Education'], ['Teaching', 'Teaching'] ];
   const group = (tag) => (['Talk', 'Next', 'Graduation'].includes(tag) ? 'Milestones' : tag);
   function renderPath() {
     return `<div class="wrap">
