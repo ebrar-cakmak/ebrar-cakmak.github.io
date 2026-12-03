@@ -100,7 +100,7 @@ window.SITE = {
   /* ---------------- Path ----------------
      tag: Research, Education, Teaching, Talk, Graduation, Next */
   path: [
-    { when: "2027 →", what: "PhD", where: "Applying now", note: "", tag: "Next" },
+    { when: "2027 →", what: "PhD", where: "Applying now", note: "Ultimately, I want to spend my academic life questioning, creating, and sharing knowledge.", tag: "Next" },
     { when: "Nov 2026", what: "Graduated with an M.Sc.", where: "Middle East Technical University · CGPA 4.00 / 4.00", note: "Defended my thesis on MWIR quantum well infrared photodetectors in October 2026.", tag: "Graduation" },
     { when: "Jun 2026", what: "Oral talk at QSIP 2026", where: "Sète, France", note: "“Characteristics of MWIR QWIPs on InP Substrates.”", tag: "Talk" },
     { when: "Jan 2025 → now", what: "Teaching Assistant", where: "Electrical and Electronics Engineering, METU", note: "Official appointment: Research Assistant. Courses and labs from analog electronics to photonics.", tag: "Teaching" },
