@@ -249,7 +249,7 @@
           <div>
             <h3>${esc(R.cleanroom.title)}</h3>
             ${R.cleanroom.text.map((t) => `<p>${txt(t)}</p>`).join('')}
-            <ul class="chips">${R.cleanroom.skills.map((k) => `<li>${esc(k)}</li>`).join('')}</ul>
+            ${R.cleanroom.skills?.length ? `<ul class="chips">${R.cleanroom.skills.map((k) => `<li>${esc(k)}</li>`).join('')}</ul>` : ''}
           </div>
         </div>
       </div>` : ''}
@@ -273,6 +273,11 @@
           <div><h3>Thesis</h3>${pubList([{ authors: R.me, title: T.title, venue: `${T.meta.replace(' · ', ', ')}. ${T.advisor}.` }])}</div>
         </div>
       </div>
+
+      ${R.ahead ? `<div class="section ahead">
+        <p class="eyebrow">Looking ahead</p>
+        <p class="ahead-text">${txt(R.ahead)}</p>
+      </div>` : ''}
     </div>`;
   }
   function afterResearch(sec) {
@@ -288,7 +293,7 @@
   }
 
   /* ---------- Path ---------- */
-  const FILTERS = [['all', 'All'], ['Research', 'Research'], ['Education', 'Education'], ['Teaching', 'Teaching'] ];
+  const FILTERS = [['all', 'All'], ['Research', 'Research'], ['Education', 'Education'], ['Teaching', 'Teaching']];
   const group = (tag) => (['Talk', 'Next', 'Graduation'].includes(tag) ? 'Milestones' : tag);
   function renderPath() {
     return `<div class="wrap">
@@ -310,6 +315,10 @@
           </li>`).join('')}
         </ol>
       </div>
+      ${S.coursework?.length ? `<div class="section">
+        ${sectionTitle('Selected coursework', 'All with AA')}
+        <div class="coursework">${S.coursework.map((g) => `<div><h4>${esc(g.level)}</h4><ul>${g.items.map(([c, n]) => `<li><code>${esc(c)}</code><span>${esc(n)}</span></li>`).join('')}</ul></div>`).join('')}</div>
+      </div>` : ''}
       ${S.teaching?.length ? `<div class="section">
         ${sectionTitle('Teaching', 'Teaching Assistant · METU EEE · since Jan 2025')}
         <ul class="courses">${S.teaching.map(([c, n]) => `<li><code>${esc(c)}</code><span>${esc(n)}</span></li>`).join('')}</ul>
@@ -555,7 +564,7 @@
     const short = (u) => String(u).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
     $('#contact').innerHTML = `<div class="spectrum" aria-hidden="true"></div>
       <div class="wrap foot">
-        <div><h2>Say hello.</h2><p>I'm applying to PhD programs and would be glad to hear from groups working on semiconductor devices, optoelectronics and III–V materials.</p></div>
+        <div><h2>Say hello.</h2><p>I'm applying to PhD programs and would be glad to hear from groups working on semiconductor and quantum devices, optoelectronics and III–V materials.</p></div>
         <ul class="foot-links">
           ${row('Email', L.email, 'mailto:' + L.email, ' <button type="button" class="copy" data-copy>Copy</button>')}
           ${row('CV', L.cv && !isTodo(L.cv) ? 'Download PDF' : L.cv, L.cv)}

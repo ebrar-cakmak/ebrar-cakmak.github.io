@@ -9,7 +9,7 @@
 
 window.SITE = {
   name: "Ebrar Çakmak",
-  eyebrow: "Semiconductor devices · Optoelectronics · METU",
+  eyebrow: "Semiconductor & quantum devices · Optoelectronics",
   coords: "39.93° N, 32.86° E",
   tagline: "I study semiconductor devices: how they are made, how they behave, and why they sometimes don't.",
   role: "Researcher in the Quantum Devices and Nanophotonics Research Group, and Research and Teaching Assistant at Middle East Technical University (METU), Ankara.",
@@ -44,7 +44,8 @@ window.SITE = {
 
   /* ---------------- Research ---------------- */
   research: {
-    lede: "I work where device physics meets the cleanroom: how a semiconductor heterostructure becomes a working device, and what sets its limits. My current work is on mid-wave infrared photodetectors, from fabrication to characterization.",
+    lede: "I work where device physics meets the cleanroom: how a semiconductor heterostructure becomes a working device, and what sets its limits. My current work is on quantum well infrared photodetectors, devices whose response is engineered through quantum confinement in III–V heterostructures.",
+    ahead: "Quantum wells taught me to think of a device as an engineered quantum system: confinement sets how it absorbs light, and carrier dynamics set how fast it responds. In my PhD, I'd like to carry that view, together with my fabrication and characterization experience, toward solid-state quantum devices more broadly.",
     cleanroom: {
       title: "From layers to devices",
       text: [
@@ -57,9 +58,10 @@ window.SITE = {
     interests: [
       "Semiconductor device physics",
       "III–V materials, heterostructures and epitaxial growth",
-      "Optoelectronic devices",
-      "Device design, fabrication and electro-optical characterization",
-      "Photodetectors and infrared imaging"
+      "Solid-state quantum devices and optoelectronics",
+      "Light–matter interactions and carrier dynamics",
+      "Infrared photodetectors and imaging",
+      "Device design, fabrication and electro-optical characterization"
     ],
     facts: [
       ["Device", "Grating-free AlₓIn₁₋ₓP/InAs MWIR quantum well infrared photodetectors"],
@@ -110,6 +112,28 @@ window.SITE = {
     { when: "2022 – Jun 2025", what: "Minor in Logic and Philosophy of Science", where: "Middle East Technical University · CGPA 4.00 / 4.00", note: "", tag: "Education" },
     { when: "Jul 2022 – Jun 2023", what: "Undergraduate Researcher", where: "ULTRAMEMS Research Group, METU", note: "MEMS memristors and neuromorphic chip design and simulation, in a TÜBİTAK-funded project. Supervisor: Prof. Barış Bayram.", tag: "Research" },
     { when: "2019 – Jun 2024", what: "B.Sc., Electrical and Electronics Engineering", where: "Middle East Technical University · CGPA 3.83 / 4.00", note: "Ranked 12th of 378 fourth-year students (top 3.2%).", tag: "Education" }
+  ],
+  /* Selected coursework: all with AA */
+  coursework: [
+    { level: "M.Sc.", items: [
+      ["PHYS439", "Physics of Semiconductor Devices I"],
+      ["PHYS539", "Optical Properties of Semiconductors"],
+      ["EE619", "High Speed Semiconductor Devices and Circuits"],
+      ["EE514", "Infrared Devices and Systems"],
+      ["PHYS586", "Introduction to Nanooptics"],
+      ["MNT502", "Characterization Techniques at the Nanoscale"],
+      ["EE510", "Analog Integrated Circuits"]
+    ] },
+    { level: "B.Sc.", items: [
+      ["EE419", "Solid State Devices"],
+      ["EE495", "Fundamentals of Photonics"],
+      ["EE413", "Introduction to VLSI Design"]
+    ] },
+    { level: "Minor", items: [
+      ["PHIL205", "Basic Philosophy of Science"],
+      ["PHIL381–382", "Scientific Method I & II"],
+      ["PHIL203", "Modern Logic I"]
+    ] }
   ],
   teaching: [
     ["EE311", "Analog Electronics"],
