@@ -27,7 +27,8 @@ window.SITE = {
     src: "photos/thermal-portrait.jpg",
     alt: "Self-portrait taken with a thermal camera",
     focus: [47, 47], // where the crosshair sits, in % from left and top
-    visible: ""      // a normal photo of you (e.g. "photos/portrait.jpg"); adds a "Visible" button
+    visible: "",     // a normal photo of you taken in the same frame; adds a "Visible" button
+    avatar: "photos/portrait.jpg" // round photo next to "Say hello"
   },
 
   highlights: [
@@ -276,6 +277,7 @@ window.SITE = {
       { title: "Ice skating", line: "Edges, spins and the occasional sit-down.", photos: ["photos/skating.jpg"] }
     ],
     also: "Also: bouldering, crochet, clay, journaling, reading philosophy, and photographing everywhere I go.",
+    special: { title: "Special mention", src: "photos/suki.jpg", caption: "Suki, my first furry friend, even if only for a little while." },
     quote: { text: "Cogito, ergo sum.", by: "René Descartes", note: "My favourite line. Alongside engineering, I completed a minor in Logic and Philosophy of Science at METU." }
   }
 };

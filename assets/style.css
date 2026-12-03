@@ -350,6 +350,12 @@ main { outline: none; position: relative; }
 .hobby .shots .photo-btn { border-radius: 0; height: 100%; }
 .hobby h3 { font-family: var(--serif); font-weight: 400; font-size: 32px; line-height: 1.1; margin: 14px 0 4px; }
 .hobby p { margin: 0; color: var(--muted); font-size: 15px; }
+.special { margin: 56px 0 0; display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 20px 32px; align-items: center; padding: 20px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.special .photo-btn { aspect-ratio: 6 / 5; border-radius: 10px; }
+.special .eyebrow { margin: 0 0 8px; }
+.special-cap { margin: 0; font-family: var(--serif); font-size: clamp(26px, 3vw, 34px); line-height: 1.2; }
+@media (max-width: 760px) { .special { grid-template-columns: 1fr; } }
+.avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; display: block; margin: 0 0 22px; border: 2px solid rgba(237, 235, 245, 0.18); }
 .quote { margin: 56px 0 0; padding: 48px 0 8px; border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; }
 .quote blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(52px, 8vw, 96px); line-height: 0.95;
   background: linear-gradient(90deg, #F6C152, #F08A2E 45%, #E3699F); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 0.08em; }

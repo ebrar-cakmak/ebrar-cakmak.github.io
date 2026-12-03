@@ -255,7 +255,7 @@
       </div>` : ''}
 
       <div class="section">
-        ${sectionTitle('From wafer to image', 'What I do in the lab')}
+        ${sectionTitle('From wafer to image')}
         <div class="steps">
           ${R.process.map((s, i) => `<div class="step"><span class="n">0${i + 1}</span><div class="ico">${ICON[s.icon] || ''}</div><h4>${esc(s.k)}</h4><p>${txt(s.d)}</p></div>`).join('')}
         </div>
@@ -544,12 +544,20 @@
           </figure>`;
         }).join('')}
       </div>
+      ${L.special ? `<figure class="special">
+        ${photoBtn(L.special.src, L.special.caption, 'data-special')}
+        <figcaption><p class="eyebrow">${esc(L.special.title)}</p><p class="special-cap">${txt(L.special.caption)}</p></figcaption>
+      </figure>` : ''}
       ${L.quote ? `<figure class="quote"><blockquote>${esc(L.quote.text)}</blockquote><figcaption><span class="mono">${esc(L.quote.by)}</span><span>${txt(L.quote.note)}</span></figcaption></figure>` : ''}
       <div class="also"><p>${txt(L.also || 'Most of my photos live on the travel map.')}</p><a class="btn" href="#/travel">Open the travel map ${ICON.arrow}</a></div>
     </div>`;
   }
   function afterLife(sec) {
     sec.addEventListener('click', (e) => {
+      if (e.target.closest('[data-special]')) {
+        const sp = S.life.special;
+        return openLB([{ src: sp.src, title: sp.title, sub: sp.caption, alt: sp.caption }], 0);
+      }
       const b = e.target.closest('[data-hobby]');
       if (!b) return;
       const h = S.life.hobbies[+b.dataset.hobby];
@@ -564,7 +572,7 @@
     const short = (u) => String(u).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
     $('#contact').innerHTML = `<div class="spectrum" aria-hidden="true"></div>
       <div class="wrap foot">
-        <div><h2>Say hello.</h2><p>I'm applying to PhD programs and would be glad to hear from groups working on semiconductor and quantum devices, optoelectronics and III–V materials.</p></div>
+        <div>${S.portrait.avatar ? `<img class="avatar" src="${esc(S.portrait.avatar)}" alt="Photo of ${esc(S.name)}" loading="lazy">` : ''}<h2>Say hello.</h2><p>I'm applying to PhD programs and would be glad to hear from groups working on semiconductor and quantum devices, optoelectronics and III–V materials.</p></div>
         <ul class="foot-links">
           ${row('Email', L.email, 'mailto:' + L.email, ' <button type="button" class="copy" data-copy>Copy</button>')}
           ${row('CV', L.cv && !isTodo(L.cv) ? 'Download PDF' : L.cv, L.cv)}
