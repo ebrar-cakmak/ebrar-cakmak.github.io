@@ -10,7 +10,7 @@
 window.SITE = {
   name: "Ebrar Çakmak",
   eyebrow: "Semiconductor & quantum devices · Optoelectronics",
-  coords: "39.93° N, 32.86° E",
+  coords: "43.40° N, 3.70° E",
   tagline: "I study semiconductor devices: how they are made, how they behave, and why they sometimes don't.",
   role: "Researcher in the Quantum Devices and Nanophotonics Research Group, and Research and Teaching Assistant at Middle East Technical University (METU), Ankara.",
   status: "Applying to PhD programs for 2027 entry.",
