@@ -34,7 +34,7 @@ window.SITE = {
   highlights: [
     { k: "M.Sc. CGPA", v: "4.00 / 4.00" },
     { k: "Oral talk", v: "QSIP 2026, Sète" },
-    { k: "B.Sc. class rank", v: "Top 3.2%" }
+    { k: "B.Sc. CGPA · class rank", v: "3.83 / 4.00 · Top 3.2%" }
   ],
 
   now: [
