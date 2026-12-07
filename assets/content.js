@@ -46,7 +46,7 @@ window.SITE = {
   /* ---------------- Research ---------------- */
   research: {
     lede: "I work where device physics meets the cleanroom: how a semiconductor heterostructure becomes a working device, and what sets its limits. My current work is on quantum well infrared photodetectors, devices whose response is engineered through quantum confinement in III–V heterostructures.",
-    ahead: "Quantum wells taught me to think of a device as an engineered quantum system: confinement sets how it absorbs light, and carrier dynamics set how fast it responds. In my PhD, I'd like to carry that view, together with my fabrication and characterization experience, toward solid-state quantum devices more broadly.",
+    ahead: "",
     cleanroom: {
       title: "From layers to devices",
       text: [
